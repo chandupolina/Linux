@@ -1,0 +1,37 @@
+06/09/2025
+maven 2 sessions
+cloud sql todays session
+
+06/10/2025
+
+maven second session
+cloud sql todays session
+SonarQube 1st class 30 mins
+
+
+
+11/06/2025
+SonarQube 2nd class.
+implementation of maven and SonarQube deeply
+
+12/06/2025
+SonarQube deepdive
+Docker Introduction roles
+Containers DockerInstallation
+cloud sql part 4
+
+
+06/19/2025
+Docker concepts all 
+
+
+
+
+
+
+
+
+
+
+
+

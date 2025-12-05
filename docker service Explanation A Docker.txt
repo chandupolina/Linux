@@ -1,0 +1,10 @@
+docker service :Explanation: A Docker Service is a high-level construct that deploys a set of containers together, ensuring scalability and availability.
+
+19. Why use Multi-stage builds in Docker?
+
+Explanation: Multi-stage builds help reduce the size of final images by removing unnecessary layers and artifacts.
+
+
+. What is the docker-compose tool used for?
+
+Explanation: docker-compose lets you define and run multi-container Docker applications with a single configuration file.

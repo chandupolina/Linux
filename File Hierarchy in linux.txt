@@ -1,0 +1,17 @@
+/ 
+bin executqble
+boot booting to los
+dev: we found the hardware device files,cpuc
+etc: configuration files
+home: personal directories contain personal data 
+lib containe shared libraries required for /bin and /sbin
+media: automatically mounts external device files in this directory 
+opt: her we found third party softwares and applications
+proc: her ewe found information of kernel processes, info of cpu and 
+root: contains configuration files and scripts of the root user
+sbin: contains essential binaries  used by the system administrator
+tmp:
+sys: kernel and  hardware information
+usr: user system resources this directory is divided into sub directories 
+run; stores runtime data 
+var: stores logs and mail data 

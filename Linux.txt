@@ -1,0 +1,56 @@
+Linux:
+Exploring ACL
+HELP COMMANDS
+
+GCP:
+VPC NOTES SUBNET CLI NOTES 
+VPC DEEP DIVE CLI CLASS  & NOTES
+
+05/07/25
+
+Linux:
+File Operations(Add text ,i/p, o/p redirects)
+system run levels (0 thru 6)
+Computer boot process
+Linux boot process
+
+
+gcp:
+vpc firewalls 11 with notes 
+firewalls part2 class 
+
+05-08-2025
+
+Computer Boot process
+Linux boot process
+
+
+11 vpc firewalls
+12 firewalls part-2
+
+
+05-09-2025
+
+Navigation commands
+gcp classes
+
+
+05-10-2025
+
+mkdir
+cd 
+
+
+
+05-14-2025
+
+
+2 gcp classes 
+linnux disk partition 
+revision of system runlevels and acl 's
+user management commands
+computer and Linux boot boot process 
+
+
+
+

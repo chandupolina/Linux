@@ -1,0 +1,8 @@
+Tool	Purpose
+ 1	Jenkins	          Automate CI/CD workflows
+ 2	Pipelines	  Code-based CI/CD automation
+ 3	Kubernetes	  Container orchestration
+ 4	Terraform	  Infrastructure as Code (IaC)
+ 5	Ansible	          Configuration management
+ 6	Nexus	          Artifact storage and delivery
+ 7	Shell Scripting	  Custom automation and glue code
